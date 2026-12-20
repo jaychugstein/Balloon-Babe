@@ -7,9 +7,14 @@ and pushes air into the balloon. Time each jump for the moment the pump bottoms 
 everything. After 11 seconds the balloon slips off the nozzle and leaks its way up into the sky, past the
 clouds, the birds and the planes, into the stars. How high can you get it?
 
-By **jaychugstein** · MIT License · **Arduboy FX / FX-C** (uses the FX flash chip).
+By **Jay Chugstein** (jaychugstein) · MIT License · **Arduboy FX / FX-C** (uses the FX flash chip).
 
-**Play it in your browser:** https://jaychugstein.github.io/Balloon-Babe/ (works on phones too)
+## Get it
+
+- **In your browser:** [play it now](https://jaychugstein.github.io/Balloon-Babe/) (works on phones too)
+- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Balloon-Babe/releases/latest)
+- **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
+- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 ![](images/screenshot1.png) ![](images/screenshot2.png)
 ![](images/screenshot3.png) ![](images/screenshot4.png)
@@ -86,7 +91,23 @@ python3 fxpack.py                          # writes BalloonBabe/fxdata/fxdata.bi
 [Ardens](https://github.com/tiberiusbrown/Ardens) emulator (MIT, by Peter Brown). It's served by GitHub
 Pages from the `docs` folder.
 
+## Credits
+
+Made by Jay Chugstein (jaychugstein). I didn't make the parts below. These people did, and I'm grateful to every one of them.
+
+| What | Who | Licence |
+| --- | --- | --- |
+| [Arduboy2](https://github.com/MLXXXp/Arduboy2), including its small letters | Scott Allen, from the [Arduboy library](https://github.com/Arduboy/Arduboy) by Kevin Bates and others | BSD-3-Clause |
+| [ArduboyFX](https://github.com/MrBlinky/ArduboyFX) | Mr.Blinky | CC0 |
+| [ArduboyTones](https://github.com/MLXXXp/ArduboyTones) | Scott Allen | MIT |
+| [Arduino AVR core](https://github.com/arduino/ArduinoCore-avr) | Arduino and its contributors | LGPL-2.1 |
+| [Ardens](https://github.com/tiberiusbrown/Ardens), the emulator that runs the browser version | Peter Brown | [MIT](docs/ARDENS_LICENSE.txt) |
+| [Poppins](https://github.com/itfoundry/Poppins) lettering | Indian Type Foundry | SIL Open Font License |
+| [Noto](https://github.com/notofonts) lettering | Google, with Adobe for the CJK fonts | SIL Open Font License |
+| [DejaVu](https://github.com/dejavu-fonts/dejavu-fonts) lettering | The DejaVu team, based on Bitstream Vera | Bitstream Vera licence |
+
+The [Arduboy](https://www.arduboy.com) was created by Kevin Bates. This is a fan-made game. It isn't made, approved or supported by Arduboy.
+
 ## License
 
-MIT — see [LICENSE](LICENSE). Uses the Arduboy2 (BSD 3-Clause), ArduboyFX (CC0) and ArduboyTones
-(BSD 3-Clause) libraries.
+MIT. See [LICENSE](LICENSE).
