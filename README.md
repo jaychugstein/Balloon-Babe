@@ -50,7 +50,7 @@ B (the outer button) is the main button, and the game shows B wherever it shows 
 
 ## Scoring
 
-- Every jump scores **5 to 100** points: timing (how close your press was to the moment the plate bottomed
+- Every jump scores **5 to 75** points: timing (how close your press was to the moment the plate bottomed
   out, measured to the millisecond, 0 points at 300 ms off) times height (a full, held jump).
   Within about 40 ms with a full jump is a **PERFECT** (with a ding).
 - Every jump gets a cheer, one of 30, from PERFECT! and FLAWLESS! down to KEEP GOING! and STAY CUTE!

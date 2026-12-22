@@ -91,7 +91,7 @@ uint16_t best;
 uint32_t frameMs, pressMs, bottomMs; bool pressed; uint8_t lastRaw;
 uint16_t timingPts;                        // jump points this round (5..100 a jump)
 float psi, nv;                             // the gauge on the hose: how full the balloon is, 0..1 round the dial (on a spring)
-constexpr float ZLO = 0.86f;               // a jump this good (timing x height) is PERFECT
+constexpr float ZLO = 0.74f;               // a jump this good (timing x height) is PERFECT: a full held jump within about 40 ms of the bottom (a full jump tops out at 0.857)
 uint8_t verdict, emptyT; bool newBest;     // the last cheer (see WORDS), frames since the balloon ran out, new best score
 const char W0[] PROGMEM = "PERFECT!",
   W1[] PROGMEM = "FLAWLESS!",
